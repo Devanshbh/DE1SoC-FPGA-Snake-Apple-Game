@@ -4,10 +4,6 @@ A hardware implementation of the classic Snake game using Verilog HDL on the DE1
 
 The game integrates finite-state-machine control, VGA graphics, PS/2 keyboard input, pseudorandom food generation and hardware collision detection.
 
-## Project demo
-
-<p align="center"><img src="assets/controls.png" width="340" alt="Snake gameplay on a VGA monitor"> <img src="assets/gameplay.png" width="240" alt="Obstacle collision during gameplay"></p>
-
 ## Features
 
 - Continuous snake movement on a 640 × 480 VGA play area, using 25 × 25 pixel blocks
