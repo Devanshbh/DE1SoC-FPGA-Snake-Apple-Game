@@ -1,8 +1,6 @@
 # VeriSnake — FPGA Snake Game
 
-A hardware implementation of the classic Snake game using Verilog HDL on the DE1-SoC (Cyclone V) FPGA. Developed as a team project for ECE241 — Digital Systems at the University of Toronto.
-
-The game integrates finite-state-machine control, VGA graphics, PS/2 keyboard input, pseudorandom food generation and hardware collision detection.
+A hardware implementation of the classic Snake game using Verilog HDL on the DE1-SoC (Cyclone V) FPGA. The game integrates finite-state-machine control, VGA graphics, PS/2 keyboard input, pseudorandom food generation and hardware collision detection.
 
 ## Features
 
@@ -100,10 +98,6 @@ The `ModelSim/Sim1`, `Sim2` and `Sim3` directories preserve development snapshot
 - **Visible boundaries:** A blue background was introduced to distinguish the playable region from the surrounding display.
 - **Rendering coordination:** Game movement and pixel drawing operate at different rates, coordinated by the game controller and drawing completion signals.
 
-## Contributors
-
-- **Devansh Bhutani:** Background display, animation control, random food positioning, score display and tail erasure.
-- **Varsan Jeyakkumar:** Snake drawing, high score, reset and erase logic, PS/2 keyboard integration, dynamic speed and colours.
 
 Acknowledgements: University of Toronto EECG course-provided VGA adapter and PS/2 controller templates.
 
